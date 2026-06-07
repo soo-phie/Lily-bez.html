@@ -1,0 +1,234 @@
+.logo-text {
+    color: #fff;
+    margin-left: 20px;
+}
+
+.logo-text h2 {
+    font-size: 24px;
+    font-weight: 800;
+    color: #ffb347;
+}
+
+.logo-text p {
+    font-size: 14px;
+    color: #fff;
+    margin-top: 5px;
+    letter-spacing: 1px;
+}
+
+/* STORY TAGLINE */
+
+.story-tagline,
+.section-slogan,
+.footer-slogan {
+    text-align: center;
+    font-size: 18px;
+    margin-top: 10px;
+    margin-bottom: 40px;
+    color: #172b51;
+    font-weight: 600;
+}
+
+/* WHY US */
+
+.why-us {
+    background: #f8f8f8;
+    text-align: center;
+}
+
+.why-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.why-box {
+    background: white;
+    padding: 25px;
+    width: 300px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* LANDLORD & TENANT */
+
+.landlord-tenant-services {
+    background: #172b51;
+    color: white;
+    text-align: center;
+}
+
+.service-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.service-card {
+    background: white;
+    color: #222;
+    width: 400px;
+    padding: 40px;
+    border-radius: 15px;
+}
+
+.service-card ul {
+    margin-top: 20px;
+}
+
+.service-card li {
+    margin-bottom: 15px;
+}
+
+/* HOW IT WORKS */
+
+.how-it-works {
+    background: #fff;
+    text-align: center;
+}
+
+.steps-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.step-box {
+    width: 250px;
+    padding: 30px;
+    background: #ffdbb4;
+    border-radius: 12px;
+}
+
+.step-box span {
+    font-size: 40px;
+    font-weight: 700;
+    color: #172b51;
+}
+
+/* PACKAGES */
+
+.packages-section {
+    background: #f4f4f4;
+    text-align: center;
+}
+
+.packages-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.package-box {
+    background: white;
+    width: 320px;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.package-box h3 {
+    color: #ff6600;
+    margin: 20px 0;
+}
+
+.package-box li {
+    margin-bottom: 15px;
+}
+
+.package-buttons {
+    margin-top: 50px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+/* CONTACT */
+
+.contact-section {
+    background: #172b51;
+    color: white;
+}
+
+.contact-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    margin-top: 50px;
+    justify-content: center;
+}
+
+.contact-form,
+.contact-info {
+    flex: 1;
+    min-width: 300px;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+}
+
+.contact-form button {
+    padding: 15px;
+    background: orange;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+/* FINAL CTA */
+
+.final-cta {
+    text-align: center;
+    background: #ffdbb4;
+}
+
+.cta-buttons {
+    margin-top: 30px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+/* FOOTER CERTIFICATIONS */
+
+.footer-certifications p {
+    margin-top: 10px;
+    color: #fff;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px) {
+
+    .logo-text {
+        display: none;
+    }
+
+    .service-card,
+    .package-box,
+    .why-box,
+    .step-box {
+        width: 100%;
+    }
+
+}
